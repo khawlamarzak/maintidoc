@@ -7,7 +7,7 @@ Toutes les données sont fictives : équipements, documents, utilisateurs, histo
 ## Avancement
 
 - [x] Étape 1 — Corpus synthétique et vérité terrain
-- [ ] Étape 2 — Ingestion et recherche textuelle
+- [x] Étape 2 — Ingestion et recherche textuelle
 - [ ] Étape 3 — Recherche visuelle, fusion, reranker
 - [ ] Étape 4 — VLM, citations, sorties structurées
 - [ ] Étape 5 — Serveur MCP, LangGraph, validation humaine
@@ -39,6 +39,28 @@ pytest -q                       # vérifie que chaque preuve est sur la page cit
 
 Le corpus est reproductible : la graine aléatoire est fixée (`SEED = 42`).
 Les images peuvent varier légèrement selon la police installée sur la machine.
+
+## Étape 2 — Ingestion et recherche textuelle
+
+```bash
+docker compose up -d                 # lance Qdrant
+python -m maintidoc.ingest           # PDF -> éléments -> vecteurs -> Qdrant
+python -m maintidoc.search "Que signifie le voyant orange TEMP sur le PC-200 ?" --user alice
+python -m maintidoc.evaluate         # Recall@5, MRR@10, nDCG@5 -> reports/retrieval_baseline.json
+```
+
+| Fichier | Rôle |
+|---|---|
+| `maintidoc/extract.py` | Découpe chaque PDF en éléments (texte, tableau, ligne, figure, OCR). |
+| `maintidoc/embedding.py` | Transforme un texte en vecteur (BGE-M3). |
+| `maintidoc/store.py` | Stocke et cherche dans Qdrant, avec le filtre d'accès. |
+| `maintidoc/ingest.py` | Enchaîne extraction, embeddings et stockage. |
+| `maintidoc/search.py` | Cherche pour un utilisateur donné. |
+| `maintidoc/evaluate.py` | Mesure la recherche avec la vérité terrain. |
+| `learn/` | Petits scripts pour comprendre l'intérieur de chaque brique. |
+
+Variables d'environnement : `EMBED_MODEL` (défaut `BAAI/bge-m3`, `hash` pour les tests),
+`QDRANT_URL` (défaut `http://localhost:6333`, ou `local:data/index/qdrant` sans Docker).
 
 ### Pièges placés volontairement
 

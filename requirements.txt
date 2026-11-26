@@ -3,3 +3,12 @@ reportlab==5.0.1
 pillow==12.3.0
 pymupdf
 pytest
+
+# Etape 2 : ingestion et recherche
+pytesseract
+qdrant-client>=1.12,<2
+# Versions choisies pour Mac Intel : torch 2.2.2 est la derniere version pour ce processeur.
+torch==2.2.2
+numpy==1.26.4
+transformers==4.44.2
+sentence-transformers==3.0.1

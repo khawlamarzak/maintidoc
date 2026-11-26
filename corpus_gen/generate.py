@@ -1,4 +1,3 @@
-
 """Genere tout le corpus MaintiDoc a partir de kb.py.
 
 Lancer depuis la racine du depot :   python -m corpus_gen.generate
@@ -15,6 +14,7 @@ from __future__ import annotations
 import json
 import random
 import shutil
+import time
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -302,7 +302,9 @@ def make_scan(model: str, rng: random.Random):
     lines += [f"- {name} : {value}" for name, value in m["inspection"]]
     lines += ["", "Conclusion : équipement apte au service."]
     img = scan_page(f"Rapport d'inspection annuelle {model}", lines, rng)
-    img.save(PDF_DIR / f"{doc_id}_v1.pdf", resolution=150)
+    # Date fixe : sinon le PDF change a chaque execution et Git le voit comme modifie.
+    fixed = time.gmtime(0)
+    img.save(PDF_DIR / f"{doc_id}_v1.pdf", resolution=150, creationDate=fixed, modDate=fixed)
     register(doc_id, "v1", f"Rapport d'inspection annuelle {model}", "rapport_scanne", 1, groups_for(model), model,
              is_scanned=True)
     name, value = m["inspection"][0]

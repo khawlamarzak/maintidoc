@@ -1,0 +1,61 @@
+{
+  "setup": "recherche dense seule, sans reranker",
+  "index": {
+    "collection": "maintidoc_text",
+    "embed_model": "BAAI/bge-m3",
+    "dim": 1024,
+    "elements": 132,
+    "corpus_sha256": "5bb0ee494d8d4cbd"
+  },
+  "global": {
+    "n": 113,
+    "recall@5": 1.0,
+    "mrr@10": 0.852,
+    "ndcg@5": 0.89
+  },
+  "par_type": {
+    "spec": {
+      "n": 28,
+      "recall@5": 1.0,
+      "mrr@10": 0.946,
+      "ndcg@5": 0.96
+    },
+    "voyant": {
+      "n": 20,
+      "recall@5": 1.0,
+      "mrr@10": 1.0,
+      "ndcg@5": 1.0
+    },
+    "alarme": {
+      "n": 24,
+      "recall@5": 1.0,
+      "mrr@10": 0.455,
+      "ndcg@5": 0.595
+    },
+    "procedure": {
+      "n": 32,
+      "recall@5": 1.0,
+      "mrr@10": 0.932,
+      "ndcg@5": 0.95
+    },
+    "schema": {
+      "n": 4,
+      "recall@5": 1.0,
+      "mrr@10": 1.0,
+      "ndcg@5": 1.0
+    },
+    "inspection": {
+      "n": 4,
+      "recall@5": 1.0,
+      "mrr@10": 1.0,
+      "ndcg@5": 1.0
+    },
+    "confidentiel": {
+      "n": 1,
+      "recall@5": 1.0,
+      "mrr@10": 1.0,
+      "ndcg@5": 1.0
+    }
+  },
+  "echecs": []
+}

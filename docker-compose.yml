@@ -1,0 +1,11 @@
+# Lancer :  docker compose up -d      Arreter :  docker compose down
+# La version de l'image sera figee a l'etape 7 (deploiement).
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+volumes:
+  qdrant_data:
