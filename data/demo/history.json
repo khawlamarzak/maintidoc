@@ -1,0 +1,202 @@
+[
+  {
+    "intervention_id": "INT-0001",
+    "equipment_id": "P-101",
+    "date": "2026-10-02",
+    "type": "corrective",
+    "technician": "TECH-06",
+    "description": "Voyant orange TEMP allumé. Niveau d'huile du palier bas. Appoint de 0,2 litre."
+  },
+  {
+    "intervention_id": "INT-0002",
+    "equipment_id": "P-101",
+    "date": "2026-10-21",
+    "type": "corrective",
+    "technician": "TECH-01",
+    "description": "Arrêt sur alarme A12. Huile foncée. Vidange des paliers effectuée."
+  },
+  {
+    "intervention_id": "INT-0003",
+    "equipment_id": "P-101",
+    "date": "2026-11-12",
+    "type": "corrective",
+    "technician": "TECH-06",
+    "description": "Voyant orange TEMP allumé de nouveau. Ventilation nettoyée. Cause non identifiée."
+  },
+  {
+    "intervention_id": "INT-0004",
+    "equipment_id": "P-102",
+    "date": "2026-03-03",
+    "type": "corrective",
+    "technician": "TECH-06",
+    "description": "Alarme A21 (Pression de refoulement basse). Rechercher une prise d'air sur la tuyauterie d'aspiration."
+  },
+  {
+    "intervention_id": "INT-0005",
+    "equipment_id": "P-102",
+    "date": "2026-03-18",
+    "type": "corrective",
+    "technician": "TECH-04",
+    "description": "Alarme A30 (Défaut capteur de température). Contrôler le câblage de la sonde, remplacer la sonde si nécessaire."
+  },
+  {
+    "intervention_id": "INT-0006",
+    "equipment_id": "P-102",
+    "date": "2026-07-26",
+    "type": "préventive",
+    "technician": "TECH-03",
+    "description": "Remplacement de la garniture mécanique réalisée selon la procédure."
+  },
+  {
+    "intervention_id": "INT-0007",
+    "equipment_id": "P-102",
+    "date": "2026-11-03",
+    "type": "préventive",
+    "technician": "TECH-03",
+    "description": "Vidange de l'huile des paliers réalisée selon la procédure."
+  },
+  {
+    "intervention_id": "INT-0008",
+    "equipment_id": "P-102",
+    "date": "2026-11-14",
+    "type": "corrective",
+    "technician": "TECH-02",
+    "description": "Alarme A21 (Pression de refoulement basse). Rechercher une prise d'air sur la tuyauterie d'aspiration."
+  },
+  {
+    "intervention_id": "INT-0009",
+    "equipment_id": "P-201",
+    "date": "2026-03-24",
+    "type": "corrective",
+    "technician": "TECH-04",
+    "description": "Alarme A02 (Surintensité moteur). Consigner la pompe et inspecter la roue par la trappe de visite."
+  },
+  {
+    "intervention_id": "INT-0010",
+    "equipment_id": "P-201",
+    "date": "2026-08-04",
+    "type": "corrective",
+    "technician": "TECH-01",
+    "description": "Alarme A02 (Surintensité moteur). Consigner la pompe et inspecter la roue par la trappe de visite."
+  },
+  {
+    "intervention_id": "INT-0011",
+    "equipment_id": "P-201",
+    "date": "2026-08-28",
+    "type": "corrective",
+    "technician": "TECH-05",
+    "description": "Alarme A14 (Température palier haute). Laisser refroidir puis contrôler la quantité de graisse."
+  },
+  {
+    "intervention_id": "INT-0012",
+    "equipment_id": "C-301",
+    "date": "2026-03-22",
+    "type": "corrective",
+    "technician": "TECH-02",
+    "description": "Alarme E11 (Filtre à air colmaté). Remplacer la cartouche du filtre à air."
+  },
+  {
+    "intervention_id": "INT-0013",
+    "equipment_id": "C-301",
+    "date": "2026-04-28",
+    "type": "corrective",
+    "technician": "TECH-03",
+    "description": "Alarme E03 (Température de refoulement haute). Nettoyer le radiateur à l'air comprimé et contrôler le niveau d'huile."
+  },
+  {
+    "intervention_id": "INT-0014",
+    "equipment_id": "C-301",
+    "date": "2026-08-19",
+    "type": "corrective",
+    "technician": "TECH-03",
+    "description": "Alarme E03 (Température de refoulement haute). Nettoyer le radiateur à l'air comprimé et contrôler le niveau d'huile."
+  },
+  {
+    "intervention_id": "INT-0015",
+    "equipment_id": "C-301",
+    "date": "2026-09-09",
+    "type": "corrective",
+    "technician": "TECH-02",
+    "description": "Alarme E11 (Filtre à air colmaté). Remplacer la cartouche du filtre à air."
+  },
+  {
+    "intervention_id": "INT-0016",
+    "equipment_id": "C-302",
+    "date": "2026-05-18",
+    "type": "préventive",
+    "technician": "TECH-04",
+    "description": "Remplacement du filtre à air réalisée selon la procédure."
+  },
+  {
+    "intervention_id": "INT-0017",
+    "equipment_id": "C-302",
+    "date": "2026-06-27",
+    "type": "corrective",
+    "technician": "TECH-03",
+    "description": "Alarme E11 (Filtre à air colmaté). Remplacer la cartouche du filtre à air."
+  },
+  {
+    "intervention_id": "INT-0018",
+    "equipment_id": "C-302",
+    "date": "2026-07-23",
+    "type": "préventive",
+    "technician": "TECH-01",
+    "description": "Vidange de l'huile du compresseur réalisée selon la procédure."
+  },
+  {
+    "intervention_id": "INT-0019",
+    "equipment_id": "C-302",
+    "date": "2026-10-13",
+    "type": "corrective",
+    "technician": "TECH-02",
+    "description": "Alarme E31 (Défaut sonde de pression). Remplacer la sonde de pression."
+  },
+  {
+    "intervention_id": "INT-0020",
+    "equipment_id": "C-302",
+    "date": "2026-11-08",
+    "type": "préventive",
+    "technician": "TECH-05",
+    "description": "Vidange de l'huile du compresseur réalisée selon la procédure."
+  },
+  {
+    "intervention_id": "INT-0021",
+    "equipment_id": "C-401",
+    "date": "2026-05-17",
+    "type": "corrective",
+    "technician": "TECH-01",
+    "description": "Alarme E04 (Température d'huile haute). Contrôler le ventilateur de refroidissement et nettoyer le radiateur."
+  },
+  {
+    "intervention_id": "INT-0022",
+    "equipment_id": "C-401",
+    "date": "2026-08-07",
+    "type": "préventive",
+    "technician": "TECH-02",
+    "description": "Contrôle du sécheur intégré réalisée selon la procédure."
+  },
+  {
+    "intervention_id": "INT-0023",
+    "equipment_id": "C-401",
+    "date": "2026-09-19",
+    "type": "corrective",
+    "technician": "TECH-06",
+    "description": "Alarme E08 (Surpression). Faire contrôler la soupape de régulation."
+  },
+  {
+    "intervention_id": "INT-0024",
+    "equipment_id": "C-401",
+    "date": "2026-10-05",
+    "type": "corrective",
+    "technician": "TECH-02",
+    "description": "Alarme E08 (Surpression). Faire contrôler la soupape de régulation."
+  },
+  {
+    "intervention_id": "INT-0025",
+    "equipment_id": "C-401",
+    "date": "2026-11-18",
+    "type": "corrective",
+    "technician": "TECH-06",
+    "description": "Alarme E24 (Défaut variateur de vitesse). Nettoyer les filtres de l'armoire électrique."
+  }
+]

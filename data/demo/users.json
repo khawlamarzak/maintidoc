@@ -1,0 +1,28 @@
+[
+  {
+    "user_id": "alice",
+    "display_name": "Alice (technicienne pompes)",
+    "role": "technicien",
+    "groups": [
+      "tech_pompes"
+    ]
+  },
+  {
+    "user_id": "bruno",
+    "display_name": "Bruno (technicien compresseurs)",
+    "role": "technicien",
+    "groups": [
+      "tech_compresseurs"
+    ]
+  },
+  {
+    "user_id": "carla",
+    "display_name": "Carla (responsable maintenance)",
+    "role": "responsable",
+    "groups": [
+      "tech_pompes",
+      "tech_compresseurs",
+      "responsables"
+    ]
+  }
+]

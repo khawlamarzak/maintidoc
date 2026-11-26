@@ -1,0 +1,32 @@
+[
+  {
+    "equipment_id": "P-101",
+    "model": "PC-200",
+    "location": "Atelier A"
+  },
+  {
+    "equipment_id": "P-102",
+    "model": "PC-200",
+    "location": "Atelier B"
+  },
+  {
+    "equipment_id": "P-201",
+    "model": "PC-350",
+    "location": "Station de pompage"
+  },
+  {
+    "equipment_id": "C-301",
+    "model": "CV-75",
+    "location": "Local compresseurs 1"
+  },
+  {
+    "equipment_id": "C-302",
+    "model": "CV-75",
+    "location": "Local compresseurs 2"
+  },
+  {
+    "equipment_id": "C-401",
+    "model": "CV-110",
+    "location": "Local compresseurs 1"
+  }
+]

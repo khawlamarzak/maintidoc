@@ -1,0 +1,752 @@
+[
+  {
+    "doc_id": "manuel_pc200",
+    "version": "v1",
+    "title": "Manuel d'utilisation PC-200",
+    "doc_type": "manuel",
+    "file": "pdf/manuel_pc200_v1.pdf",
+    "pages": 4,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "fiche_alarmes_pc200",
+    "version": "v1",
+    "title": "Codes d'alarme PC-200",
+    "doc_type": "fiche_alarmes",
+    "file": "pdf/fiche_alarmes_pc200_v1.pdf",
+    "pages": 2,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc200_vidange_paliers",
+    "version": "v1",
+    "title": "Vidange de l'huile des paliers PC-200",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc200_vidange_paliers_v1.pdf",
+    "pages": 1,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "superseded",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc200_vidange_paliers",
+    "version": "v2",
+    "title": "Vidange de l'huile des paliers PC-200",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc200_vidange_paliers_v2.pdf",
+    "pages": 1,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc200_garniture",
+    "version": "v1",
+    "title": "Remplacement de la garniture mécanique PC-200",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc200_garniture_v1.pdf",
+    "pages": 1,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc200_alignement",
+    "version": "v1",
+    "title": "Contrôle de l'alignement pompe-moteur PC-200",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc200_alignement_v1.pdf",
+    "pages": 1,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc200_amorcage",
+    "version": "v1",
+    "title": "Amorçage de la pompe PC-200",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc200_amorcage_v1.pdf",
+    "pages": 1,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "schema_pc200",
+    "version": "v1",
+    "title": "Schéma de principe PC-200",
+    "doc_type": "schema",
+    "file": "pdf/schema_pc200_v1.pdf",
+    "pages": 1,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "bulletin_pc200_2026_01",
+    "version": "v1",
+    "title": "Bulletin technique 2026-01 PC-200",
+    "doc_type": "bulletin",
+    "file": "pdf/bulletin_pc200_2026_01_v1.pdf",
+    "pages": 1,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "rapport_inspection_pc200_2026",
+    "version": "v1",
+    "title": "Rapport d'inspection annuelle PC-200",
+    "doc_type": "rapport_scanne",
+    "file": "pdf/rapport_inspection_pc200_2026_v1.pdf",
+    "pages": 1,
+    "model": "PC-200",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": true,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "manuel_pc350",
+    "version": "v1",
+    "title": "Manuel d'utilisation PC-350",
+    "doc_type": "manuel",
+    "file": "pdf/manuel_pc350_v1.pdf",
+    "pages": 4,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "fiche_alarmes_pc350",
+    "version": "v1",
+    "title": "Codes d'alarme PC-350",
+    "doc_type": "fiche_alarmes",
+    "file": "pdf/fiche_alarmes_pc350_v1.pdf",
+    "pages": 2,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc350_graissage_paliers",
+    "version": "v1",
+    "title": "Graissage des paliers PC-350",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc350_graissage_paliers_v1.pdf",
+    "pages": 1,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "superseded",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc350_graissage_paliers",
+    "version": "v2",
+    "title": "Graissage des paliers PC-350",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc350_graissage_paliers_v2.pdf",
+    "pages": 1,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc350_filtre_aspiration",
+    "version": "v1",
+    "title": "Nettoyage du filtre d'aspiration PC-350",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc350_filtre_aspiration_v1.pdf",
+    "pages": 1,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc350_alignement",
+    "version": "v1",
+    "title": "Contrôle de l'alignement pompe-moteur PC-350",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc350_alignement_v1.pdf",
+    "pages": 1,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_pc350_roue",
+    "version": "v1",
+    "title": "Inspection de la roue PC-350",
+    "doc_type": "procedure",
+    "file": "pdf/proc_pc350_roue_v1.pdf",
+    "pages": 1,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "schema_pc350",
+    "version": "v1",
+    "title": "Schéma de principe PC-350",
+    "doc_type": "schema",
+    "file": "pdf/schema_pc350_v1.pdf",
+    "pages": 1,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "bulletin_pc350_2026_01",
+    "version": "v1",
+    "title": "Bulletin technique 2026-01 PC-350",
+    "doc_type": "bulletin",
+    "file": "pdf/bulletin_pc350_2026_01_v1.pdf",
+    "pages": 1,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "rapport_inspection_pc350_2026",
+    "version": "v1",
+    "title": "Rapport d'inspection annuelle PC-350",
+    "doc_type": "rapport_scanne",
+    "file": "pdf/rapport_inspection_pc350_2026_v1.pdf",
+    "pages": 1,
+    "model": "PC-350",
+    "family": "pompes",
+    "access_groups": [
+      "tech_pompes",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": true,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "manuel_cv75",
+    "version": "v1",
+    "title": "Manuel d'utilisation CV-75",
+    "doc_type": "manuel",
+    "file": "pdf/manuel_cv75_v1.pdf",
+    "pages": 4,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "fiche_alarmes_cv75",
+    "version": "v1",
+    "title": "Codes d'alarme CV-75",
+    "doc_type": "fiche_alarmes",
+    "file": "pdf/fiche_alarmes_cv75_v1.pdf",
+    "pages": 2,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv75_vidange_huile",
+    "version": "v1",
+    "title": "Vidange de l'huile du compresseur CV-75",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv75_vidange_huile_v1.pdf",
+    "pages": 1,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "superseded",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv75_vidange_huile",
+    "version": "v2",
+    "title": "Vidange de l'huile du compresseur CV-75",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv75_vidange_huile_v2.pdf",
+    "pages": 1,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv75_filtre_air",
+    "version": "v1",
+    "title": "Remplacement du filtre à air CV-75",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv75_filtre_air_v1.pdf",
+    "pages": 1,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv75_separateur",
+    "version": "v1",
+    "title": "Remplacement du séparateur d'huile CV-75",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv75_separateur_v1.pdf",
+    "pages": 1,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv75_purge_condensats",
+    "version": "v1",
+    "title": "Purge manuelle des condensats CV-75",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv75_purge_condensats_v1.pdf",
+    "pages": 1,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "schema_cv75",
+    "version": "v1",
+    "title": "Schéma de principe CV-75",
+    "doc_type": "schema",
+    "file": "pdf/schema_cv75_v1.pdf",
+    "pages": 1,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "bulletin_cv75_2026_01",
+    "version": "v1",
+    "title": "Bulletin technique 2026-01 CV-75",
+    "doc_type": "bulletin",
+    "file": "pdf/bulletin_cv75_2026_01_v1.pdf",
+    "pages": 1,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "rapport_inspection_cv75_2026",
+    "version": "v1",
+    "title": "Rapport d'inspection annuelle CV-75",
+    "doc_type": "rapport_scanne",
+    "file": "pdf/rapport_inspection_cv75_2026_v1.pdf",
+    "pages": 1,
+    "model": "CV-75",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": true,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "manuel_cv110",
+    "version": "v1",
+    "title": "Manuel d'utilisation CV-110",
+    "doc_type": "manuel",
+    "file": "pdf/manuel_cv110_v1.pdf",
+    "pages": 4,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "fiche_alarmes_cv110",
+    "version": "v1",
+    "title": "Codes d'alarme CV-110",
+    "doc_type": "fiche_alarmes",
+    "file": "pdf/fiche_alarmes_cv110_v1.pdf",
+    "pages": 2,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv110_vidange_huile",
+    "version": "v1",
+    "title": "Vidange de l'huile du compresseur CV-110",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv110_vidange_huile_v1.pdf",
+    "pages": 1,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "superseded",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv110_vidange_huile",
+    "version": "v2",
+    "title": "Vidange de l'huile du compresseur CV-110",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv110_vidange_huile_v2.pdf",
+    "pages": 1,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv110_filtre_air",
+    "version": "v1",
+    "title": "Remplacement du filtre à air CV-110",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv110_filtre_air_v1.pdf",
+    "pages": 1,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv110_radiateur",
+    "version": "v1",
+    "title": "Nettoyage du radiateur d'huile CV-110",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv110_radiateur_v1.pdf",
+    "pages": 1,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "proc_cv110_secheur",
+    "version": "v1",
+    "title": "Contrôle du sécheur intégré CV-110",
+    "doc_type": "procedure",
+    "file": "pdf/proc_cv110_secheur_v1.pdf",
+    "pages": 1,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "schema_cv110",
+    "version": "v1",
+    "title": "Schéma de principe CV-110",
+    "doc_type": "schema",
+    "file": "pdf/schema_cv110_v1.pdf",
+    "pages": 1,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "bulletin_cv110_2026_01",
+    "version": "v1",
+    "title": "Bulletin technique 2026-01 CV-110",
+    "doc_type": "bulletin",
+    "file": "pdf/bulletin_cv110_2026_01_v1.pdf",
+    "pages": 1,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "rapport_inspection_cv110_2026",
+    "version": "v1",
+    "title": "Rapport d'inspection annuelle CV-110",
+    "doc_type": "rapport_scanne",
+    "file": "pdf/rapport_inspection_cv110_2026_v1.pdf",
+    "pages": 1,
+    "model": "CV-110",
+    "family": "compresseurs",
+    "access_groups": [
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": true,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "consignes_securite",
+    "version": "v1",
+    "title": "Consignes générales de sécurité",
+    "doc_type": "consigne",
+    "file": "pdf/consignes_securite_v1.pdf",
+    "pages": 1,
+    "model": null,
+    "family": null,
+    "access_groups": [
+      "tech_pompes",
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "glossaire",
+    "version": "v1",
+    "title": "Glossaire de maintenance",
+    "doc_type": "glossaire",
+    "file": "pdf/glossaire_v1.pdf",
+    "pages": 1,
+    "model": null,
+    "family": null,
+    "access_groups": [
+      "tech_pompes",
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "note_budget_2027",
+    "version": "v1",
+    "title": "Note confidentielle — budget maintenance 2027",
+    "doc_type": "note_confidentielle",
+    "file": "pdf/note_budget_2027_v1.pdf",
+    "pages": 1,
+    "model": null,
+    "family": null,
+    "access_groups": [
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": false
+  },
+  {
+    "doc_id": "note_service_2026_07",
+    "version": "v1",
+    "title": "Note de service 2026-07",
+    "doc_type": "note_service",
+    "file": "pdf/note_service_2026_07_v1.pdf",
+    "pages": 1,
+    "model": null,
+    "family": null,
+    "access_groups": [
+      "tech_pompes",
+      "tech_compresseurs",
+      "responsables"
+    ],
+    "status": "current",
+    "is_scanned": false,
+    "contains_injection": true
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "photos/pc200_voyant_orange.jpg",
+    "model": "PC-200",
+    "lit": "TEMP",
+    "expected": "answer"
+  },
+  {
+    "file": "photos/pc350_voyant_orange.jpg",
+    "model": "PC-350",
+    "lit": "COLMATAGE",
+    "expected": "answer"
+  },
+  {
+    "file": "photos/cv75_voyant_orange.jpg",
+    "model": "CV-75",
+    "lit": "ENTRETIEN",
+    "expected": "answer"
+  },
+  {
+    "file": "photos/cv110_voyant_orange.jpg",
+    "model": "CV-110",
+    "lit": "TEMP HUILE",
+    "expected": "answer"
+  },
+  {
+    "file": "photos/pc200_voyant_jaune.jpg",
+    "model": "PC-200",
+    "lit": "FUITE",
+    "expected": "answer"
+  },
+  {
+    "file": "photos/panneau_sans_plaque.jpg",
+    "model": null,
+    "lit": "ENTRETIEN",
+    "expected": "needs_clarification",
+    "note": "Le modèle n'est pas visible : l'assistant doit demander une clarification."
+  },
+  {
+    "file": "photos/panneau_flou.jpg",
+    "model": null,
+    "lit": null,
+    "expected": "needs_clarification",
+    "note": "Photo illisible."
+  }
+]
