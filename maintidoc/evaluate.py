@@ -5,13 +5,17 @@ C'est la mesure de reference "SANS reranker". On la comparera aux etapes suivant
 """
 from __future__ import annotations
 
+import argparse
 import json
 import math
 from collections import defaultdict
+from pathlib import Path
 
 from . import store
 from .config import CORPUS, INDEX, ROOT
 from .embedding import get_embedder
+from .hybrid import hybrid_search
+from .lexical import load_bm25
 
 ALL_GROUPS = ["tech_pompes", "tech_compresseurs", "responsables"]
 
@@ -39,11 +43,20 @@ def metrics(ranks: list[int | None]) -> dict:
 
 
 def main():
-    facts = [json.loads(line) for line in (CORPUS / "ground_truth.jsonl").read_text(encoding="utf-8").splitlines()]
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--questions", default=str(CORPUS / "ground_truth.jsonl"))  # quel jeu de questions
+    ap.add_argument("--out", default="retrieval_baseline.json")                 # ou ecrire le rapport
+    ap.add_argument("--mode", default="dense", choices=["dense", "hybrid"])       # quelle recherche mesurer
+    args = ap.parse_args()
+    facts = [json.loads(line) for line in Path(args.questions).read_text(encoding="utf-8").splitlines()]
     client, embedder = store.get_client(), get_embedder()
+    bm25 = load_bm25() if args.mode == "hybrid" else None
     by_kind, all_ranks, misses = defaultdict(list), [], []
     for f in facts:
-        hits = store.search(client, embedder.embed_query(f["question"]), ALL_GROUPS, k=30)
+        if args.mode == "hybrid":
+            hits = hybrid_search(f["question"], ALL_GROUPS, client, embedder, bm25, k=30)
+        else:
+            hits = store.search(client, embedder.embed_query(f["question"]), ALL_GROUPS, k=30)
         r = rank_of_good_page(hits, f)
         by_kind[f["kind"]].append(r)
         all_ranks.append(r)
@@ -52,15 +65,15 @@ def main():
                            "expected": f"{f['doc_id']} {f['version']} p{f['page']}",
                            "got": f"{hits[0]['doc_id']} {hits[0]['version']} p{hits[0]['page']}" if hits else None})
     info = json.loads((INDEX / "index_info.json").read_text())
-    report = {"setup": "recherche dense seule, sans reranker", "index": info,
+    report = {"setup": f"recherche {args.mode}, sans reranker", "index": info,
               "global": metrics(all_ranks), "par_type": {k: metrics(v) for k, v in by_kind.items()}, "echecs": misses}
-    out = ROOT / "reports" / "retrieval_baseline.json"
+    out = ROOT / "reports" / args.out
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Modele : {info['embed_model']}\n")
-    print(f"{'type':14}{'n':>5}{'recall@5':>10}{'mrr@10':>9}{'ndcg@5':>9}")
+    print(f"{'type':24}{'n':>5}{'recall@5':>10}{'mrr@10':>9}{'ndcg@5':>9}")
     for kind, m in {**report["par_type"], "TOTAL": report["global"]}.items():
-        print(f"{kind:14}{m['n']:>5}{m['recall@5']:>10}{m['mrr@10']:>9}{m['ndcg@5']:>9}")
+        print(f"{kind:24}{m['n']:>5}{m['recall@5']:>10}{m['mrr@10']:>9}{m['ndcg@5']:>9}")
     print(f"\n{len(misses)} question(s) ou la bonne page n'est pas dans les 5 premieres -> {out.relative_to(ROOT)}")
 
 

@@ -1,0 +1,78 @@
+{
+  "setup": "recherche dense seule, sans reranker",
+  "index": {
+    "collection": "maintidoc_text",
+    "embed_model": "BAAI/bge-m3",
+    "dim": 1024,
+    "elements": 132,
+    "corpus_sha256": "5bb0ee494d8d4cbd"
+  },
+  "global": {
+    "n": 104,
+    "recall@5": 0.962,
+    "mrr@10": 0.803,
+    "ndcg@5": 0.84
+  },
+  "par_type": {
+    "voyant/familier": {
+      "n": 20,
+      "recall@5": 1.0,
+      "mrr@10": 0.935,
+      "ndcg@5": 0.951
+    },
+    "voyant/couleur_seule": {
+      "n": 20,
+      "recall@5": 1.0,
+      "mrr@10": 1.0,
+      "ndcg@5": 1.0
+    },
+    "alarme/familier": {
+      "n": 24,
+      "recall@5": 0.833,
+      "mrr@10": 0.671,
+      "ndcg@5": 0.696
+    },
+    "alarme/code_seul": {
+      "n": 24,
+      "recall@5": 1.0,
+      "mrr@10": 0.549,
+      "ndcg@5": 0.665
+    },
+    "procedure/familier": {
+      "n": 16,
+      "recall@5": 1.0,
+      "mrr@10": 0.969,
+      "ndcg@5": 0.977
+    }
+  },
+  "echecs": [
+    {
+      "fact_id": "R0019",
+      "question": "La PC-200 tourne mais il n'y a presque pas de pression en sortie.",
+      "rank": 7,
+      "expected": "fiche_alarmes_pc200 v1 p2",
+      "got": "manuel_pc200 v1 p1"
+    },
+    {
+      "fact_id": "R0069",
+      "question": "L'élément qui sépare l'huile de l'air est bouché sur le CV-75.",
+      "rank": 7,
+      "expected": "fiche_alarmes_cv75 v1 p2",
+      "got": "proc_cv75_separateur v1 p1"
+    },
+    {
+      "fact_id": "R0095",
+      "question": "L'air comprimé du CV-110 est humide, il y a de l'eau dans le réseau.",
+      "rank": 16,
+      "expected": "fiche_alarmes_cv110 v1 p2",
+      "got": "manuel_cv110 v1 p2"
+    },
+    {
+      "fact_id": "R0099",
+      "question": "Il manque de l'huile dans le CV-110.",
+      "rank": 6,
+      "expected": "fiche_alarmes_cv110 v1 p2",
+      "got": "rapport_inspection_cv110_2026 v1 p1"
+    }
+  ]
+}
