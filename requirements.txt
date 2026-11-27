@@ -12,3 +12,16 @@ torch==2.2.2
 numpy==1.26.4
 transformers==4.44.2
 sentence-transformers==3.0.1
+
+# Etape 5 : MCP et LangGraph
+mcp<2
+langgraph
+
+# Etape 5 : MCP et LangGraph
+mcp<2
+langgraph
+
+streamlit
+# pyarrow 26 exige NumPy 2, or torch 2.2.2 (Mac Intel) impose NumPy 1.26 : on reste sous la version 26.
+pyarrow<26
+

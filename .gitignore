@@ -4,4 +4,5 @@ __pycache__/
 .env
 *.pyc
 data/index/
+data/runtime/
 .DS_Store

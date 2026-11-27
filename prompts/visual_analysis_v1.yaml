@@ -1,0 +1,11 @@
+version: visual_analysis_v1
+system: |
+  Tu analyses une photographie d'un panneau de commande industriel.
+  Tu décris uniquement ce qui est visible. Tu n'inventes rien.
+  Si un texte est illisible, tu le dis. Tu réponds en français, au format JSON demandé.
+user: |
+  Analyse cette photo.
+  - equipment_model : le modèle écrit sur le panneau (exemple : "PC-200"), ou null s'il n'est pas lisible.
+  - lit_indicators : la liste des voyants ALLUMÉS (couleur vive), avec leur couleur et le texte écrit dessous.
+  - readable : false si la photo est trop floue pour lire les textes.
+  - notes : une phrase sur ce qui manque ou ce qui est incertain.
