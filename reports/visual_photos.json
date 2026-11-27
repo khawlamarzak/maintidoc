@@ -1,0 +1,47 @@
+{
+  "modele": "clip-ViT-B-32 + clip-ViT-B-32-multilingual-v1",
+  "correct": 5,
+  "total": 5,
+  "details": [
+    {
+      "photo": "photos/pc200_voyant_orange.jpg",
+      "attendu": "PC-200",
+      "obtenu": "PC-200",
+      "type": "manuel",
+      "score": 0.844,
+      "ok": true
+    },
+    {
+      "photo": "photos/pc350_voyant_orange.jpg",
+      "attendu": "PC-350",
+      "obtenu": "PC-350",
+      "type": "manuel",
+      "score": 0.854,
+      "ok": true
+    },
+    {
+      "photo": "photos/cv75_voyant_orange.jpg",
+      "attendu": "CV-75",
+      "obtenu": "CV-75",
+      "type": "manuel",
+      "score": 0.845,
+      "ok": true
+    },
+    {
+      "photo": "photos/cv110_voyant_orange.jpg",
+      "attendu": "CV-110",
+      "obtenu": "CV-110",
+      "type": "manuel",
+      "score": 0.85,
+      "ok": true
+    },
+    {
+      "photo": "photos/pc200_voyant_jaune.jpg",
+      "attendu": "PC-200",
+      "obtenu": "PC-200",
+      "type": "manuel",
+      "score": 0.863,
+      "ok": true
+    }
+  ]
+}
