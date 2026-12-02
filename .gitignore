@@ -6,3 +6,8 @@ __pycache__/
 data/index/
 data/runtime/
 .DS_Store
+mlruns/models/
+data/train/
+*.safetensors
+*.bin
+*.pt

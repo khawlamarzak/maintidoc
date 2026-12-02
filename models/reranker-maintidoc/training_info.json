@@ -1,0 +1,8 @@
+{
+  "base": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "triplets": 924,
+  "epochs": 2,
+  "batch": 16,
+  "lr": 2e-05,
+  "seed": 42
+}

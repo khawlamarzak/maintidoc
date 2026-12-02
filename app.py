@@ -88,7 +88,8 @@ if run:
 
     if out.get("history"):
         st.subheader("Historique des interventions (via MCP)")
-        st.table([{k: h[k] for k in ("date", "type", "description")} for h in out["history"]])
+        rows = "\n".join(f"| {h['date']} | {h['type']} | {h['description']} |" for h in out["history"])
+        st.markdown("| Date | Type | Description |\n|---|---|---|\n" + rows)
 
     waiting = out.get("__interrupt__")
     if waiting:
@@ -113,5 +114,5 @@ if run:
                    + (" (déjà existant : aucun doublon créé)" if t.get("duplicate") else ""))
 
     with st.expander("Trace technique (versions, durées, étapes)"):
-        st.write(out.get("events", []))
+        st.text("\n".join(out.get("events", [])))
         st.json(out.get("trace", {}))

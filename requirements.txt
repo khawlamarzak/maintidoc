@@ -24,4 +24,4 @@ langgraph
 streamlit
 # pyarrow 26 exige NumPy 2, or torch 2.2.2 (Mac Intel) impose NumPy 1.26 : on reste sous la version 26.
 pyarrow<26
-
+mlflow-skinny

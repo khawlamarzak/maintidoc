@@ -1,0 +1,64 @@
+{
+  "setup": "recherche hybrid, reranker cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "index": {
+    "collection": "maintidoc_text",
+    "embed_model": "BAAI/bge-m3",
+    "dim": 1024,
+    "elements": 132,
+    "corpus_sha256": "5bb0ee494d8d4cbd"
+  },
+  "global": {
+    "n": 52,
+    "recall@5": 0.962,
+    "mrr@10": 0.903,
+    "ndcg@5": 0.916
+  },
+  "par_type": {
+    "voyant/familier": {
+      "n": 10,
+      "recall@5": 1.0,
+      "mrr@10": 0.9,
+      "ndcg@5": 0.926
+    },
+    "voyant/couleur_seule": {
+      "n": 10,
+      "recall@5": 1.0,
+      "mrr@10": 1.0,
+      "ndcg@5": 1.0
+    },
+    "alarme/familier": {
+      "n": 12,
+      "recall@5": 0.833,
+      "mrr@10": 0.704,
+      "ndcg@5": 0.73
+    },
+    "alarme/code_seul": {
+      "n": 12,
+      "recall@5": 1.0,
+      "mrr@10": 1.0,
+      "ndcg@5": 1.0
+    },
+    "procedure/familier": {
+      "n": 8,
+      "recall@5": 1.0,
+      "mrr@10": 0.938,
+      "ndcg@5": 0.954
+    }
+  },
+  "echecs": [
+    {
+      "fact_id": "R0089",
+      "question": "L'huile du CV-110 a dépassé la limite et le compresseur s'est arrêté.",
+      "rank": 9,
+      "expected": "fiche_alarmes_cv110 v1 p1",
+      "got": "manuel_cv110 v1 p2"
+    },
+    {
+      "fact_id": "R0095",
+      "question": "L'air comprimé du CV-110 est humide, il y a de l'eau dans le réseau.",
+      "rank": null,
+      "expected": "fiche_alarmes_cv110 v1 p2",
+      "got": "schema_cv110 v1 p1"
+    }
+  ]
+}

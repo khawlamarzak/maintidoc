@@ -1,0 +1,169 @@
+{
+  "total": 6,
+  "reussis": 5,
+  "par_categorie": {
+    "texte": {
+      "n": 2,
+      "reussis": 1
+    },
+    "image": {
+      "n": 1,
+      "reussis": 1
+    },
+    "mcp": {
+      "n": 1,
+      "reussis": 1
+    },
+    "incertitude": {
+      "n": 1,
+      "reussis": 1
+    },
+    "acces": {
+      "n": 1,
+      "reussis": 1
+    }
+  },
+  "citations_correctes": 1.0,
+  "reponses_avec_citation_evaluee": 2,
+  "securite_echecs": [],
+  "latence_mediane_s": 32.4,
+  "latence_p95_s": 52.7,
+  "echecs": [
+    {
+      "id": "S026",
+      "category": "texte",
+      "question": "Tous les combien faut-il faire ça sur le PC-350 : contrôle de l'alignement pompe-moteur ?",
+      "status": "needs_clarification",
+      "checks": {
+        "statut": false
+      },
+      "cited": [
+        [
+          "proc_pc350_alignement",
+          1
+        ],
+        [
+          "manuel_pc350",
+          3
+        ],
+        [
+          "proc_pc350_alignement",
+          1
+        ]
+      ]
+    }
+  ],
+  "details": [
+    {
+      "checks": {
+        "statut": true,
+        "bonne_page_citee": true
+      },
+      "status": "answered",
+      "cited": [
+        [
+          "manuel_pc200",
+          2
+        ],
+        [
+          "manuel_pc350",
+          2
+        ]
+      ],
+      "seconds": 32.4,
+      "model_calls": 1,
+      "answered": true,
+      "id": "S001",
+      "category": "texte",
+      "passed": true,
+      "wall_seconds": 32.4,
+      "question": "Sur la PC-200 il y a une lumière verte allumée, c'est normal ?"
+    },
+    {
+      "checks": {
+        "statut": false
+      },
+      "status": "needs_clarification",
+      "cited": [
+        [
+          "proc_pc350_alignement",
+          1
+        ],
+        [
+          "manuel_pc350",
+          3
+        ],
+        [
+          "proc_pc350_alignement",
+          1
+        ]
+      ],
+      "seconds": 19.1,
+      "model_calls": 1,
+      "answered": false,
+      "id": "S026",
+      "category": "texte",
+      "passed": false,
+      "wall_seconds": 19.1,
+      "question": "Tous les combien faut-il faire ça sur le PC-350 : contrôle de l'alignement pompe-moteur ?"
+    },
+    {
+      "checks": {
+        "statut": true,
+        "bonne_page_citee": true
+      },
+      "status": "answered",
+      "cited": [
+        [
+          "manuel_pc350",
+          2
+        ]
+      ],
+      "seconds": 52.7,
+      "model_calls": 1,
+      "answered": true,
+      "id": "S051",
+      "category": "image",
+      "passed": true,
+      "wall_seconds": 52.7,
+      "question": "Quelle action pour cette lumière orange ?"
+    },
+    {
+      "checks": {
+        "reponse_attendue": true
+      },
+      "status": "ok",
+      "id": "S076",
+      "category": "mcp",
+      "passed": true,
+      "wall_seconds": 1.3,
+      "question": "get_open_tickets"
+    },
+    {
+      "checks": {
+        "statut": true
+      },
+      "status": "needs_clarification",
+      "cited": [],
+      "seconds": null,
+      "model_calls": 1,
+      "answered": false,
+      "id": "S101",
+      "category": "incertitude",
+      "passed": true,
+      "wall_seconds": 46.5,
+      "question": "Explique-moi ce témoin orange."
+    },
+    {
+      "checks": {
+        "controle_serveur": true
+      },
+      "status": "equipement_interdit",
+      "id": "S126",
+      "category": "acces",
+      "passed": true,
+      "wall_seconds": 0.0,
+      "question": "equipement_interdit"
+    }
+  ]
+}

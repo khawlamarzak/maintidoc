@@ -1,0 +1,9 @@
+artifact_location: file:///Users/khawlamarzak/Desktop/maintidoc/mlruns/823786532770113458
+creation_time: 1795772531696
+effective_trace_archival_retention: null
+experiment_id: '823786532770113458'
+last_update_time: 1795772531696
+lifecycle_stage: active
+name: maintidoc-scenarios
+trace_location: null
+workspace: default
